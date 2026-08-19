@@ -1,0 +1,21 @@
+{
+  "name": "pc-lopal",
+  "version": "1.0.0",
+  "description": "repositório para armazenar os códigos da aula.",
+  "main": "index.js",
+  "scripts": {
+    "dev": "node main.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Jeffminho/pc-lopal.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "bugs": {
+    "url": "https://github.com/Jeffminho/pc-lopal/issues"
+  },
+  "homepage": "https://github.com/Jeffminho/pc-lopal#readme"
+}
